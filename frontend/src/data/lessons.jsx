@@ -109,6 +109,41 @@ export const lessons = {
       description: "Put your new skills together.",
       link: "/lesson/trumpet/first-song",
     },
+    {
+      number: 6,
+      icon: "🎵",
+      title: "Long Tones",
+      description: "Learn how to have consistent sound",
+      link: "/lesson/trumpet/long-tones",
+    },
+    {
+      number: 7,
+      icon: "🎺",
+      title: "More notes",
+      description: "Expand your range of notes",
+      link: "/lesson/trumpet/expand-range",
+    },
+    {
+      number: 8,
+      icon: "🎼",
+      title: "Read Music",
+      description: "Reading Music",
+      link: "/lesson/trumpet/read-music",
+    },
+    {
+      number: 9,
+      icon: "🎵",
+      title: "Rhythm",
+      description: "learn Rhythm",
+      link: "/lesson/trumpet/rhythm",
+    },
+    {
+      number: 10,
+      icon: "🎶",
+      title: "Musical Expression",
+      description: "Learn dynamics",
+      link: "/lesson/trumpet/expression",
+    },
   ],
 
   ukulele: [
