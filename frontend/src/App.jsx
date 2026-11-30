@@ -27,6 +27,11 @@ import TrumpetBreathing from "./lessons/trumpet/Lesson2-Breathing";
 import TrumpetFirstNotes from "./lessons/trumpet/Lesson3-FirstNotes";
 import TrumpetBasicFingering from "./lessons/trumpet/Lesson4-BasicFingering";
 import TrumpetFirstSong from "./lessons/trumpet/Lesson5-FirstSong";
+import TrumpetLesson6 from "./lessons/trumpet/Lesson6";
+import TrumpetLesson7 from "./lessons/trumpet/Lesson7";
+import TrumpetLesson8 from "./lessons/trumpet/Lesson8";
+import TrumpetLesson9 from "./lessons/trumpet/Lesson9";
+import TrumpetLesson10 from "./lessons/trumpet/Lesson10";
 import UkuleleLesson1 from "./lessons/ukulele/Lesson1-GettingStarted";
 import UkuleleLesson2 from "./lessons/ukulele/Lesson2-Tuning";
 import UkuleleLesson3 from "./lessons/ukulele/Lesson3-OpenStrings";
@@ -65,6 +70,11 @@ function App() {
           <Route path="/lesson/trumpet/first-notes" element={<TrumpetFirstNotes />} />
           <Route path="/lesson/trumpet/basic-fingering" element={<TrumpetBasicFingering />} />
           <Route path="/lesson/trumpet/first-song" element={<TrumpetFirstSong />} />
+          <Route path="/lesson/trumpet/long-tones" element={<TrumpetLesson6 />} />
+          <Route path="/lesson/trumpet/expand-range" element={<TrumpetLesson7 />} />
+          <Route path="/lesson/trumpet/read-music" element={<TrumpetLesson8 />} />
+          <Route path="/lesson/trumpet/rhythm" element={<TrumpetLesson9 />} />
+          <Route path="/lesson/trumpet/expression" element={<TrumpetLesson10 />} />
           <Route path="/lesson/ukulele/getting-started" element={<UkuleleLesson1 />} />
           <Route path="/lesson/ukulele/tuning" element={<UkuleleLesson2 />} />
           <Route path="/lesson/ukulele/open-strings" element={<UkuleleLesson3 />} />

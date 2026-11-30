@@ -43,7 +43,7 @@ function Breathing() {
 
         <section className="lesson-header">
           <p className="eyebrow">
-            LESSON 2 OF 5 • TRUMPET
+            LESSON 2 OF 10 • TRUMPET
           </p>
 
           <h1>Breathing & Embouchure</h1>
