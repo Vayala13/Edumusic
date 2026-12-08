@@ -41,7 +41,7 @@ function FirstNotes() {
         </Link>
 
         <section className="lesson-header">
-          <p className="eyebrow">LESSON 3 OF 5 • TRUMPET</p>
+          <p className="eyebrow">LESSON 3 OF 10 • TRUMPET</p>
           <h1>Your First Notes</h1>
           <p>Learn your first trumpet notes.</p>
         </section>

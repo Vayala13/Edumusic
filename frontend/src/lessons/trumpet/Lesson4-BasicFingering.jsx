@@ -43,7 +43,7 @@ function BasicFingering() {
 
         <section className="lesson-header">
           <p className="eyebrow">
-            LESSON 4 OF 5 • TRUMPET
+            LESSON 4 OF 10 • TRUMPET
           </p>
 
           <h1>Basic Fingering</h1>

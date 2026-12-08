@@ -43,7 +43,7 @@ function FirstSong() {
 
         <section className="lesson-header">
           <p className="eyebrow">
-            LESSON 5 OF 5 • TRUMPET
+            LESSON 5 OF 10 • TRUMPET
           </p>
 
           <h1>Playing Your First Song</h1>
